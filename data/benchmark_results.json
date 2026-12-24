@@ -1,0 +1,44 @@
+{
+  "TCP Maintenance (RTT + ACK)": {
+    "avg_ms": 12.06,
+    "p95_ms": 17.998,
+    "min_ms": 3.29,
+    "max_ms": 21.023
+  },
+  "UDP Sensor (send-only)": {
+    "avg_ms": 0.09,
+    "p95_ms": 0.215,
+    "min_ms": 0.028,
+    "max_ms": 0.274
+  },
+  "XML-RPC (RTT)": {
+    "avg_ms": 1.242,
+    "p95_ms": 1.525,
+    "min_ms": 0.981,
+    "max_ms": 1.63
+  },
+  "Direct Transient (online RTT)": {
+    "avg_ms": 0.212,
+    "p95_ms": 0.237,
+    "min_ms": 0.156,
+    "max_ms": 0.843
+  },
+  "Persistent Queue (SQLite + push)": {
+    "avg_ms": 6.515,
+    "p95_ms": 7.67,
+    "min_ms": 3.168,
+    "max_ms": 8.153
+  },
+  "Pub/Sub (2 subs RTT)": {
+    "avg_ms": 0.283,
+    "p95_ms": 0.438,
+    "min_ms": 0.21,
+    "max_ms": 0.452
+  },
+  "Stream TCP (persistent write)": {
+    "avg_ms": 0.09,
+    "p95_ms": 0.198,
+    "min_ms": 0.037,
+    "max_ms": 0.219
+  }
+}
